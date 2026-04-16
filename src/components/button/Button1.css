@@ -1,0 +1,13 @@
+.myButton1{
+    background: linear-gradient(135deg, #ccdf1ef7, #0ad31b);
+
+    font-size: large;
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+     box-shadow: 5px 15px rgba(129, 44, 44, 0.485);
+     transition: all;
+}

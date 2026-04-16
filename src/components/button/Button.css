@@ -1,0 +1,9 @@
+.myButton{
+    cursor: pointer;
+    background-color: blue;
+    border: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    margin: auto;
+    padding: auto;
+}
